@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Server Suraksha</title>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:#081421;
+color:#fff;
+}
+
+header{
+position:fixed;
+width:100%;
+top:0;
+background:#0d1b2a;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+z-index:1000;
+box-shadow:0 2px 10px rgba(0,0,0,.4);
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#00bfff;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+margin-left:25px;
+}
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+}
+
+.hero-content h1{
+font-size:65px;
+margin-bottom:20px;
+}
+
+.hero-content p{
+font-size:22px;
+max-width:800px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:15px 35px;
+background:#00bfff;
+color:white;
+text-decoration:none;
+border-radius:5px;
+font-weight:bold;
+}
+
+section{
+padding:90px 8%;
+}
+
+.title{
+text-align:center;
+font-size:40px;
+margin-bottom:50px;
+color:#00bfff;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:#112240;
+padding:25px;
+border-radius:12px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card i{
+font-size:40px;
+color:#00bfff;
+margin-bottom:15px;
+}
+
+.disclaimer{
+background:#1b263b;
+padding:30px;
+border-left:5px solid red;
+border-radius:10px;
+line-height:1.8;
+}
+
+.contact{
+text-align:center;
+font-size:20px;
+line-height:2;
+}
+
+footer{
+background:#0d1b2a;
+padding:25px;
+text-align:center;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25d366;
+color:white;
+width:60px;
+height:60px;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:30px;
+text-decoration:none;
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">🛡 Server Suraksha</div>
+<nav>
+<a href="#services">Services</a>
+<a href="#process">Process</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h1>Server Suraksha</h1>
+<p>
+Professional Preventive Maintenance Services for HPE & Dell Servers.
+Keeping Your Servers Clean, Reliable and Protected.
+</p>
+<a href="#contact" class="btn">Request PM Service</a>
+</div>
+</section>
+
+<section id="services">
+<h2 class="title">Our PM Services</h2>
+
+<div class="grid">
+
+<div class="card">
+<i class="fas fa-broom"></i>
+<h3>Dust Cleaning</h3>
+<p>Internal and external server cleaning.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-fan"></i>
+<h3>Fan Inspection</h3>
+<p>Cleaning and airflow verification.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-network-wired"></i>
+<h3>Cable Inspection</h3>
+<p>Cable routing and physical checks.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-server"></i>
+<h3>Rack Cleaning</h3>
+<p>Server rack and environment cleaning.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-lightbulb"></i>
+<h3>LED Verification</h3>
+<p>Status LED and alert checks.</p>
+</div>
+
+<div class="card">
+<i class="fas fa-shield-halved"></i>
+<h3>Health Inspection</h3>
+<p>Basic server physical health verification.</p>
+</div>
+
+</div>
+</section>
+
+<section id="process">
+<h2 class="title">PM Activity Process</h2>
+
+<div class="card">
+<ol>
+<li>Site Visit</li>
+<li>Initial Health Verification</li>
+<li>Dust Cleaning Activity</li>
+<li>Fan & Airflow Inspection</li>
+<li>Cable Verification</li>
+<li>Server Verification</li>
+<li>PM Report Submission</li>
+</ol>
+</div>
+</section>
+
+<section>
+<h2 class="title">Supported Servers</h2>
+
+<div class="grid">
+<div class="card">
+<h3>HPE ProLiant Servers</h3>
+</div>
+
+<div class="card">
+<h3>Dell PowerEdge Servers</h3>
+</div>
+</div>
+
+</section>
+
+<section>
+<h2 class="title">Important Disclaimer</h2>
+
+<div class="disclaimer">
+Before any Preventive Maintenance (PM) activity, customers must take a complete backup of all critical data.
+
+Server Suraksha shall not be responsible for any data loss, application failure, operating system issue, hardware issue, or business interruption occurring before, during, or after maintenance activity.
+
+By availing our services, the customer confirms that a valid backup has been taken prior to maintenance.
+</div>
+</section>
+
+<section id="contact">
+<h2 class="title">Contact Us</h2>
+
+<div class="contact">
+<h3>ArYaN YaDaV</h3>
+<p>📞 +91 8882507879</p>
+<p>📧 ay8882507879@gmail.com</p>
+<p>Available for Preventive Maintenance Services</p>
+</div>
+</section>
+
+<footer>
+© 2026 Server Suraksha | Preventive Maintenance You Can Trust
+</footer>
+
+<a class="whatsapp" href="https://wa.me/918882507879" target="_blank">
+<i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>
